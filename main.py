@@ -12,6 +12,7 @@ except FileNotFoundError:
 
 
 gold, enemy = hero.adventure()
+player [" level "] = hero.level_for( player ["gold"])
 player["gold"] += gold
 player["last_played"] = datetime.now().strftime("%Y-%m-%d %H:%M")
 print(f"You beat a {enemy} and earned {gold} gold")
@@ -19,4 +20,4 @@ print(f"You beat a {enemy} and earned {gold} gold")
 with open("hero_save.json", "w") as f:
     json.dump(player,f,indent=4)
 
-print(f"{player['name']} | Level {player['level']} | Gold{player['gold']}")
+print(f"{player['name']} | Level {player['level']} | Gold {player['gold']}")

@@ -11,5 +11,6 @@ def adventure() :
     enemy = random.choice(["slime" , "goblin" , "bat"])
     return gold, enemy
 
-    
+def level_for( gold ):
+    return 1 + gold // 50
             
